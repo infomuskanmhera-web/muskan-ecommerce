@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/static/css/main.9828dd6f.css",
+    "main.js": "/static/js/main.883ef0d1.js",
+    "static/js/453.f7146000.chunk.js": "/static/js/453.f7146000.chunk.js",
+    "static/media/kidwear.jpg": "/static/media/kidwear.15c328b348d41ebc73b8.jpg",
+    "index.html": "/index.html",
+    "main.9828dd6f.css.map": "/static/css/main.9828dd6f.css.map",
+    "main.883ef0d1.js.map": "/static/js/main.883ef0d1.js.map",
+    "453.f7146000.chunk.js.map": "/static/js/453.f7146000.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9828dd6f.css",
+    "static/js/main.883ef0d1.js"
+  ]
+}
